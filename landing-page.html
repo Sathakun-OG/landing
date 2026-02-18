@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaSify - Modern SaaS Solution</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="bi bi-rocket-takeoff"></i> SaaSify
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#features" id="featuresDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Features</a>
+                        <ul class="dropdown-menu" aria-labelledby="featuresDropdown">
+                            <li><a class="dropdown-item" href="#features">All Features</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-lightning-charge"></i> Performance</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-shield-check"></i> Security</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-graph-up-arrow"></i> Scalability</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-people"></i> Collaboration</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Documentation</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="solutionsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Solutions</a>
+                        <ul class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                            <li><h6 class="dropdown-header">By Industry</h6></li>
+                            <li><a class="dropdown-item" href="#">Technology</a></li>
+                            <li><a class="dropdown-item" href="#">Finance</a></li>
+                            <li><a class="dropdown-item" href="#">Healthcare</a></li>
+                            <li><a class="dropdown-item" href="#">Retail</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><h6 class="dropdown-header">By Use Case</h6></li>
+                            <li><a class="dropdown-item" href="#">Team Management</a></li>
+                            <li><a class="dropdown-item" href="#">Project Tracking</a></li>
+                            <li><a class="dropdown-item" href="#">Analytics</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="resourcesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
+                        <ul class="dropdown-menu" aria-labelledby="resourcesDropdown">
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-book"></i> Blog</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-file-earmark-pdf"></i> Guides</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-play-circle"></i> Webinars</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-chat-dots"></i> Community</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-question-circle"></i> Help Center</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-code-square"></i> API Docs</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact-section">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="#cta" class="btn btn-primary-custom btn-sm">Get Started</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-link position-relative cart-toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" title="Shopping Cart">
+                            <i class="bi bi-cart3"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-badge" id="cartBadge">0</span>
+                        </button>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <span class="dark-mode-toggle" title="Toggle Dark Mode">
+                            <i class="bi bi-moon-stars"></i>
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero-section">
+        <!-- YouTube Background Video Container -->
+        <div class="youtube-background-container">
+            <iframe class="youtube-background-full" width="100%" height="100%" src="https://www.youtube.com/embed/BoZUJc5OGdA?autoplay=1&mute=1&loop=1&playlist=BoZUJc5OGdA&start=19" title="YouTube video player" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+        
+        <!-- Video Overlay -->
+        <div class="hero-overlay"></div>
+        
+        <!-- Hero Content -->
+        <div class="container hero-container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <h1 class="hero-title">Transform Your Business with SaaSify</h1>
+                    <p class="hero-subtitle">
+                        The all-in-one platform that helps modern teams collaborate, innovate, and scale faster than ever before.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#pricing" class="btn btn-primary-custom">Start Free Trial</a>
+                        <a href="#features" class="btn btn-outline-custom">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 hero-image text-center">
+                    <img src="data:image/svg+xml,%3Csvg width='500' height='400' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='500' height='400' fill='%23ffffff' rx='20'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='%23667eea' text-anchor='middle' dominant-baseline='middle' font-family='Arial'%3EHero Illustration%3C/text%3E%3C/svg%3E" alt="Hero Illustration" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURES SECTION ========== -->
+    <section id="features" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center">
+                <h2 class="section-title">Powerful Features</h2>
+                <p class="section-subtitle">Everything you need to succeed in one place</p>
+            </div>
+            <div class="row g-4">
+                <!-- Feature 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-lightning-charge"></i>
+                        </div>
+                        <h4>Lightning Fast</h4>
+                        <p class="text-muted">Experience blazing-fast performance with our optimized infrastructure and cutting-edge technology.</p>
+                    </div>
+                </div>
+                <!-- Feature 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4>Secure & Reliable</h4>
+                        <p class="text-muted">Enterprise-grade security with 99.9% uptime guarantee. Your data is safe with us.</p>
+                    </div>
+                </div>
+                <!-- Feature 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <h4>Scalable Solution</h4>
+                        <p class="text-muted">Grow without limits. Our platform scales seamlessly as your business expands.</p>
+                    </div>
+                </div>
+                <!-- Feature 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h4>Team Collaboration</h4>
+                        <p class="text-muted">Work together effortlessly with real-time collaboration tools and seamless integrations.</p>
+                    </div>
+                </div>
+                <!-- Feature 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-bar-chart"></i>
+                        </div>
+                        <h4>Analytics & Insights</h4>
+                        <p class="text-muted">Make data-driven decisions with powerful analytics and comprehensive reporting tools.</p>
+                    </div>
+                </div>
+                <!-- Feature 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-headset"></i>
+                        </div>
+                        <h4>24/7 Support</h4>
+                        <p class="text-muted">Our dedicated support team is always here to help you succeed, anytime you need us.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="data:image/svg+xml,%3Csvg width='600' height='400' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='600' height='400' fill='%23f8f9fa' rx='15'/%3E%3Ccircle cx='300' cy='200' r='80' fill='%23667eea' opacity='0.2'/%3E%3Ctext x='50%25' y='50%25' font-size='20' fill='%23667eea' text-anchor='middle' dominant-baseline='middle' font-family='Arial'%3EAbout Image%3C/text%3E%3C/svg%3E" alt="About Us" class="img-fluid about-image">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title">Why Choose SaaSify?</h2>
+                    <p class="text-muted mb-4">
+                        We're on a mission to empower businesses of all sizes with the tools they need to thrive in the digital age. Our platform combines simplicity with powerful features to deliver exceptional results.
+                    </p>
+                    <ul class="about-list list-unstyled">
+                        <li><i class="bi bi-check-circle-fill"></i> Intuitive and user-friendly interface</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Seamless integration with your favorite tools</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Advanced automation to save time</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Customizable workflows for your needs</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Regular updates and new features</li>
+                    </ul>
+                    <a href="#pricing" class="btn btn-primary-custom mt-3">Get Started Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRICING SECTION ========== -->
+    <section id="pricing" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center">
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-subtitle">Choose the perfect plan for your needs</p>
+            </div>
+            <div class="row g-4">
+                <!-- Starter Plan -->
+                <div class="col-lg-4">
+                    <div class="pricing-card">
+                        <h4>Starter</h4>
+                        <div class="pricing-price">$19<span class="fs-6 text-muted">/month</span></div>
+                        <p class="text-muted">Perfect for individuals and small teams</p>
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check-circle-fill"></i> Up to 5 team members</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 10 GB storage</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Basic analytics</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Email support</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Mobile app access</li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100 rounded-pill" data-add-to-cart data-product-name="Starter Plan" data-product-price="19" data-product-icon="bi-rocket-takeoff">Choose Plan</button>
+                    </div>
+                </div>
+                <!-- Professional Plan (Popular) -->
+                <div class="col-lg-4">
+                    <div class="pricing-card popular">
+                        <span class="popular-badge">Most Popular</span>
+                        <h4>Professional</h4>
+                        <div class="pricing-price">$49<span class="fs-6 text-muted">/month</span></div>
+                        <p class="text-muted">Ideal for growing businesses</p>
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check-circle-fill"></i> Up to 20 team members</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 100 GB storage</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Advanced analytics</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Priority support</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Custom integrations</li>
+                        </ul>
+                        <button class="btn btn-primary-custom w-100 rounded-pill" data-add-to-cart data-product-name="Professional Plan" data-product-price="49" data-product-icon="bi-star-fill">Choose Plan</button>
+                    </div>
+                </div>
+                <!-- Enterprise Plan -->
+                <div class="col-lg-4">
+                    <div class="pricing-card">
+                        <h4>Enterprise</h4>
+                        <div class="pricing-price">$99<span class="fs-6 text-muted">/month</span></div>
+                        <p class="text-muted">For large organizations</p>
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check-circle-fill"></i> Unlimited team members</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Unlimited storage</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Enterprise analytics</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 24/7 dedicated support</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Custom development</li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100 rounded-pill" data-add-to-cart data-product-name="Enterprise Plan" data-product-price="99" data-product-icon="bi-building">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+    <section id="testimonials" class="py-5">
+        <div class="container py-5">
+            <div class="text-center">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Trusted by thousands of businesses worldwide</p>
+            </div>
+            <div class="row g-4">
+                <!-- Testimonial 1 -->
+                <div class="col-lg-4">
+                    <div class="testimonial-card">
+                        <img src="data:image/svg+xml,%3Csvg width='70' height='70' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='35' cy='35' r='35' fill='%23667eea'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle' font-family='Arial'%3ESJ%3C/text%3E%3C/svg%3E" alt="Sarah Johnson" class="testimonial-avatar">
+                        <p class="testimonial-text">
+                            "SaaSify has completely transformed how our team collaborates. The intuitive interface and powerful features make it an essential tool for our daily operations."
+                        </p>
+                        <div class="testimonial-name">Sarah Johnson</div>
+                        <div class="testimonial-role">CEO, TechStart Inc.</div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="col-lg-4">
+                    <div class="testimonial-card">
+                        <img src="data:image/svg+xml,%3Csvg width='70' height='70' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='35' cy='35' r='35' fill='%23764ba2'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle' font-family='Arial'%3EMC%3C/text%3E%3C/svg%3E" alt="Michael Chen" class="testimonial-avatar">
+                        <p class="testimonial-text">
+                            "The analytics and reporting features are outstanding. We've gained insights that helped us increase productivity by 40% in just three months."
+                        </p>
+                        <div class="testimonial-name">Michael Chen</div>
+                        <div class="testimonial-role">Product Manager, InnovateCo</div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="col-lg-4">
+                    <div class="testimonial-card">
+                        <img src="data:image/svg+xml,%3Csvg width='70' height='70' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='35' cy='35' r='35' fill='%2328a745'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle' font-family='Arial'%3EER%3C/text%3E%3C/svg%3E" alt="Emily Rodriguez" class="testimonial-avatar">
+                        <p class="testimonial-text">
+                            "Outstanding customer support and a platform that just works. We migrated from our old system in days, not weeks. Highly recommended!"
+                        </p>
+                        <div class="testimonial-name">Emily Rodriguez</div>
+                        <div class="testimonial-role">Operations Director, GrowthLabs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center cta-content">
+                    <h2 class="display-4 fw-bold mb-4">Ready to Get Started?</h2>
+                    <p class="lead mb-4">
+                        Join thousands of businesses already using SaaSify to streamline their operations and accelerate growth.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 justify-content-center">
+                        <a href="#pricing" class="btn btn-primary-custom btn-lg">Start Your Free Trial</a>
+                        <a href="#contact" class="btn btn-outline-custom btn-lg">Schedule a Demo</a>
+                    </div>
+                    <p class="mt-4 mb-0"><small>No credit card required • 14-day free trial • Cancel anytime</small></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact-section" class="contact-section bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <!-- Contact Form -->
+                <div class="col-lg-6">
+                    <form class="contact-form">
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-600">Full Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-600">Email Address</label>
+                            <input type="email" class="form-control" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label fw-600">Subject</label>
+                            <input type="text" class="form-control" id="subject" placeholder="How can we help?" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-600">Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Tell us more about your inquiry..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom w-100">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h5>Address</h5>
+                                <p>123 Business Street<br>San Francisco, CA 94105<br>United States</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="bi bi-telephone"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h5>Phone</h5>
+                                <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h5>Email</h5>
+                                <p>hello@saasify.com<br>support@saasify.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="bi bi-clock"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h5>Business Hours</h5>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday - Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0188659087446!2d-122.39805!3d37.7749!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064b7e7e8d9%3A0x1234567890abcdef!2s123%20Business%20Street%2C%20San%20Francisco%2C%20CA%2094105!5e0!3m2!1sen!2sus!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SHOPPING CART OFFCANVAS ========== -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartOffcanvasLabel">
+                <i class="bi bi-cart3"></i> Shopping Cart
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cartItems" class="cart-items-container">
+                <div class="empty-cart text-center py-5">
+                    <i class="bi bi-bag"></i>
+                    <p class="mt-3 text-muted">Your cart is empty</p>
+                    <a href="#pricing" class="btn btn-primary-custom btn-sm" data-bs-dismiss="offcanvas">Continue Shopping</a>
+                </div>
+            </div>
+            <div id="cartSummary" class="cart-summary" style="display: none;">
+                <hr>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="d-flex justify-content-between mb-3">
+                    <span>Tax (10%):</span>
+                    <span id="tax">$0.00</span>
+                </div>
+                <div class="d-flex justify-content-between fw-bold fs-5 mb-3">
+                    <span>Total:</span>
+                    <span id="total">$0.00</span>
+                </div>
+                <button class="btn btn-primary-custom w-100 mb-2">Proceed to Checkout</button>
+                <button class="btn btn-outline-secondary w-100" data-bs-dismiss="offcanvas">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Company Info -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5><i class="bi bi-rocket-takeoff"></i> SaaSify</h5>
+                    <p class="mb-4">Empowering businesses with innovative SaaS solutions for the modern world.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <!-- Product Links -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Product</h5>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">Integrations</a></li>
+                        <li><a href="#">API Documentation</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                <!-- Company Links -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Support Links -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: #2a2a2a;">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <p class="mb-0">&copy; 2026 SaaSify. All rights reserved. Built with <i class="bi bi-heart-fill text-danger"></i> by our team.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar background change on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.05)';
+            }
+        });
+
+        // Simple dark mode toggle (optional enhancement)
+        const darkModeToggle = document.querySelector('.dark-mode-toggle');
+        darkModeToggle.addEventListener('click', function() {
+            // This is a placeholder for dark mode functionality
+            // You can implement full dark mode by toggling CSS classes
+            alert('Dark mode toggle clicked! You can implement full dark mode functionality here.');
+        });
+
+        // ========== SHOPPING CART FUNCTIONALITY ==========
+        class ShoppingCart {
+            constructor() {
+                this.items = JSON.parse(localStorage.getItem('cartItems')) || [];
+                this.init();
+            }
+
+            init() {
+                this.updateBadge();
+                this.renderCart();
+                this.attachEventListeners();
+            }
+
+            addItem(name, price, icon = 'bi-box') {
+                const existingItem = this.items.find(item => item.name === name);
+                if (existingItem) {
+                    existingItem.quantity++;
+                } else {
+                    this.items.push({ name, price, quantity: 1, icon });
+                }
+                this.save();
+                this.updateBadge();
+                this.renderCart();
+                this.showNotification(`${name} added to cart!`);
+            }
+
+            removeItem(name) {
+                this.items = this.items.filter(item => item.name !== name);
+                this.save();
+                this.updateBadge();
+                this.renderCart();
+            }
+
+            updateQuantity(name, quantity) {
+                const item = this.items.find(item => item.name === name);
+                if (item) {
+                    item.quantity = Math.max(1, quantity);
+                    this.save();
+                    this.updateBadge();
+                    this.renderCart();
+                }
+            }
+
+            save() {
+                localStorage.setItem('cartItems', JSON.stringify(this.items));
+            }
+
+            updateBadge() {
+                const badge = document.getElementById('cartBadge');
+                const totalItems = this.items.reduce((sum, item) => sum + item.quantity, 0);
+                badge.textContent = totalItems;
+                badge.style.display = totalItems > 0 ? 'flex' : 'none';
+            }
+
+            getTotal() {
+                return this.items.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            }
+
+            renderCart() {
+                const cartItemsContainer = document.getElementById('cartItems');
+                const cartSummary = document.getElementById('cartSummary');
+
+                if (this.items.length === 0) {
+                    cartItemsContainer.innerHTML = `
+                        <div class="empty-cart text-center py-5">
+                            <i class="bi bi-bag"></i>
+                            <p class="mt-3 text-muted">Your cart is empty</p>
+                            <a href="#pricing" class="btn btn-primary-custom btn-sm" data-bs-dismiss="offcanvas">Continue Shopping</a>
+                        </div>
+                    `;
+                    cartSummary.style.display = 'none';
+                    return;
+                }
+
+                cartItemsContainer.innerHTML = this.items.map(item => `
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <i class="bi ${item.icon}"></i>
+                        </div>
+                        <div class="cart-item-details">
+                            <div class="cart-item-name">${item.name}</div>
+                            <div class="cart-item-price">$${item.price.toFixed(2)}</div>
+                            <div class="cart-item-quantity">
+                                <button onclick="cart.updateQuantity('${item.name}', ${item.quantity - 1})">−</button>
+                                <span>${item.quantity}</span>
+                                <button onclick="cart.updateQuantity('${item.name}', ${item.quantity + 1})">+</button>
+                            </div>
+                        </div>
+                        <button class="cart-item-remove" onclick="cart.removeItem('${item.name}')">
+                            <i class="bi bi-trash"></i>
+                        </button>
+                    </div>
+                `).join('');
+
+                const subtotal = this.getTotal();
+                const tax = subtotal * 0.1;
+                const total = subtotal + tax;
+
+                document.getElementById('subtotal').textContent = `$${subtotal.toFixed(2)}`;
+                document.getElementById('tax').textContent = `$${tax.toFixed(2)}`;
+                document.getElementById('total').textContent = `$${total.toFixed(2)}`;
+                cartSummary.style.display = 'block';
+            }
+
+            attachEventListeners() {
+                // Add sample products to cart (for demo)
+                const addToCartButtons = document.querySelectorAll('[data-add-to-cart]');
+                addToCartButtons.forEach(button => {
+                    button.addEventListener('click', () => {
+                        const productName = button.getAttribute('data-product-name');
+                        const productPrice = parseFloat(button.getAttribute('data-product-price'));
+                        const productIcon = button.getAttribute('data-product-icon') || 'bi-box';
+                        this.addItem(productName, productPrice, productIcon);
+                    });
+                });
+            }
+
+            showNotification(message) {
+                const notification = document.createElement('div');
+                notification.className = 'position-fixed bottom-0 end-0 m-3 alert alert-success alert-dismissible fade show';
+                notification.style.zIndex = '9999';
+                notification.innerHTML = `
+                    ${message}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                `;
+                document.body.appendChild(notification);
+                setTimeout(() => notification.remove(), 3000);
+            }
+        }
+
+        // Initialize cart
+        const cart = new ShoppingCart();
+
+        // ========== YOUTUBE BACKGROUND VIDEO OPTIMIZATION ==========
+        (function optimizeYouTubeVideo() {
+            const youtubeIframe = document.querySelector('.youtube-background');
+            
+            if (!youtubeIframe) return;
+
+            // Ensure video is always visible
+            youtubeIframe.style.display = 'block';
+
+            youtubeIframe.addEventListener('load', function() {
+                console.log('YouTube background video loaded successfully');
+                youtubeIframe.style.display = 'block';
+            });
+
+            // Keep video visible on resize
+            window.addEventListener('resize', function() {
+                youtubeIframe.style.display = 'block';
+            });
+        })();
+    </script>
+
+</body>
+</html>
